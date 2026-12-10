@@ -83,7 +83,7 @@ public partial class MainWindow
         return pathPart[..(slashIndex + 1)] + Uri.EscapeDataString(fileName) + queryPart;
     }
 
-    /// <summary>Loads the save list from the repository's static index (no GitHub API rate limit).</summary>
+    /// <summary>Loads the save list from the repository's static index.</summary>
     private async Task RefreshAutoSaveListAsync()
     {
         if (AutoSaveListBox == null) return;
